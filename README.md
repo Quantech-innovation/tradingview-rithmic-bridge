@@ -35,7 +35,7 @@
 
 The TradingView → Rithmic Bridge closes the gap between strategy development and live execution. When a Pine Script strategy fires an alert, this bridge receives the webhook, validates it via IP whitelist and secret header authentication, parses the payload using typed Pydantic v2 models, and routes the order to the correct Rithmic account — all within TradingView's strict 3-second webhook response window.
 
-Built for professional futures traders running automated strategies through Rithmic's institutional-grade execution infrastructure.
+Built for futures traders running automated strategies through Rithmic's execution infrastructure.
 
 ---
 
